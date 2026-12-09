@@ -24,7 +24,7 @@ the [short version](#the-short-version) is enough.
 | Talk with the developers | Discord, `#development` |
 | Change code, a translation, an icon | A pull request on GitHub, against `dev` |
 | Join the team, or get the Beta or Dev channel | [rayelinux.com/en/join](https://rayelinux.com/en/join/) |
-| See what's planned | Discord `#roadmap`, or [rayelinux.com/en/roadmap](https://rayelinux.com/en/roadmap/) |
+| See what's new | [rayelinux.com/en/whats-new](https://rayelinux.com/en/whats-new/) |
 | Report a security problem | Privately, by mail to bonjour@rayelinux.com. Never in a public issue |
 
 ## Which repository
