@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Something in Raye Linux does not work as it should
+about: Something in SlateOS does not work as it should
 labels: bug
 ---
 

@@ -1,4 +1,4 @@
-<!-- The base branch at the top must be `dev`, not `main`. Guide: https://github.com/Raye-Linux/.github/blob/main/CONTRIBUTING.md -->
+<!-- The base branch at the top must be `dev`, not `main`. Guide: https://github.com/Slate-Inside/.github/blob/main/CONTRIBUTING.md -->
 
 **What this changes, and why:**
 
