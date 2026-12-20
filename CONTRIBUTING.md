@@ -18,14 +18,14 @@ the [short version](#the-short-version) is enough.
 
 | I want to… | Go to |
 |---|---|
-| Ask a question or get help | Discord, `#help` forum: [www.slateos.invalid/discord](https://www.slateos.invalid/discord) |
+| Ask a question or get help | Discord, `#help` forum: [www.slateinside.com/discord](https://www.slateinside.com/discord) |
 | Report a bug | An issue on the right repository (see [below](#reporting-a-bug)), or the `#bugs` forum on Discord |
 | Suggest an idea | Discord, `#ideas` |
 | Talk with the developers | Discord, `#development` |
 | Change code, a translation, an icon | A pull request on GitHub, against `dev` |
-| Join the team, or get the Beta or Dev channel | [slateos.invalid/en/join](https://slateos.invalid/en/join/) |
-| See what's new | [slateos.invalid/en/whats-new](https://slateos.invalid/en/whats-new/) |
-| Report a security problem | Privately, by mail to bonjour@slateos.invalid. Never in a public issue |
+| Join the team, or get the Beta or Dev channel | [slateinside.com/en/join](https://slateinside.com/en/join/) |
+| See what's new | [slateinside.com/en/whats-new](https://slateinside.com/en/whats-new/) |
+| Report a security problem | Privately, by mail to bonjour@slateinside.com. Never in a public issue |
 
 ## Which repository
 
@@ -45,7 +45,7 @@ the [short version](#the-short-version) is enough.
 | The kernel | [`kernel`](https://github.com/Slate-Inside/kernel) |
 | Slate Community, the chat | [`community`](https://github.com/Slate-Inside/community) |
 | The user guide | [`handbook`](https://github.com/Slate-Inside/handbook) |
-| slateos.invalid, and the Discord support assistant | [`website`](https://github.com/Slate-Inside/website) |
+| slateinside.com, and the Discord support assistant | [`website`](https://github.com/Slate-Inside/website) |
 | The Discord bot (map of its parts) and the mirror tools | [`bot`](https://github.com/Slate-Inside/bot) |
 
 Translations go in the repository of the app you translate: Settings
@@ -54,15 +54,15 @@ request per repository.
 
 Not sure? Ask in `#development` before you start. It saves you a rewrite.
 
-## GitHub, git.slateos.invalid and the mirrors
+## GitHub, git.slateinside.com and the mirrors
 
 Today, **GitHub is where pull requests go.** The same code is copied, commit
-for commit, to git.slateos.invalid (our own server), Codeberg, GitLab and
-dl.slateos.invalid/git. Those copies are **read-only**: a pull request or a
+for commit, to git.slateinside.com (our own server), Codeberg, GitLab and
+dl.slateinside.com/git. Those copies are **read-only**: a pull request or a
 push there is overwritten at the next sync. Clone from any of them, but
 open your pull request on GitHub.
 
-git.slateos.invalid will become the main place later. When it does, this
+git.slateinside.com will become the main place later. When it does, this
 guide and the Discord will say so; until then, nothing changes for you.
 
 ## The branches
@@ -186,9 +186,9 @@ A fix found in Beta is a new build: it starts again from Dev.
 
 To get the updates yourself: **Settings › Slate Update › Slate Insider**.
 Public Beta is open to everyone. Beta and Dev need the badge on your Slate
-account (apply at [slateos.invalid/en/join](https://slateos.invalid/en/join/)),
+account (apply at [slateinside.com/en/join](https://slateinside.com/en/join/)),
 then sign the PC in under **Settings › Accounts**. More:
-[slateos.invalid/en/insider](https://slateos.invalid/en/insider/).
+[slateinside.com/en/insider](https://slateinside.com/en/insider/).
 
 Only maintainers publish. The publishing tools are public:
 [`iso/tools/publishing.md`](https://github.com/Slate-Inside/iso/blob/main/tools/publishing.md)
@@ -238,5 +238,5 @@ before you post them.
   addresses of your network in a commit, a test file, a log or a screenshot.
 - **Licence.** Your contribution is published under the repository's
   licence (GPL-3.0-or-later for most of them).
-- Be kind. The server [rules](https://slateos.invalid/en/rules/) apply on
+- Be kind. The server [rules](https://slateinside.com/en/rules/) apply on
   GitHub too.
